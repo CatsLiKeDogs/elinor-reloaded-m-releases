@@ -7,7 +7,7 @@ This repo holds only the installers. Elinor Reloaded (M) 1.13 and later read its
 ## Install
 
 1. Download `ElinorReloadedM-Setup-x.y.z.exe` from the [latest release](https://github.com/CatsLiKeDogs/elinor-reloaded-m-releases/releases/latest).
-2. Optional: check it against the SHA-256 in the release notes. In PowerShell: `Get-FileHash .\ElinorReloadedM-Setup-1.13.0.exe -Algorithm SHA256`.
+2. Optional: check it against the SHA-256 in the release notes. In PowerShell: `Get-FileHash .\ElinorReloadedM-Setup-x.y.z.exe -Algorithm SHA256`, with the version you downloaded.
 3. Run it. It installs for your Windows user only, with no admin needed, to `%LOCALAPPDATA%\Programs\Elinor Reloaded (M)`, and adds a Start menu entry.
    - The setup is not signed, so Windows may say "Windows protected your PC": click "More info", then "Run anyway".
    - If the original Elinor reloaded is on the PC, the setup copies its profiles and can remove it. Windows asks for admin for that part.
@@ -22,7 +22,7 @@ This repo holds only the installers. Elinor Reloaded (M) 1.13 and later read its
 
 - **Increment Guard (sell):** skips the increment fighters and bait sitting on or just over the best buy order, and copies one step under the next real seller. A short note under the prices says what it skipped and what the plain copy would have been. Off gives Elinor's own copy. Saved with each profile.
 - **Big jump question:** with auto copy on, if the guarded price is more than 2x Elinor's plain copy, it asks which one to copy.
-- It remembers your own sell order, so it does not undercut itself.
+- It remembers your own Jita sell order. When yours is the cheapest, the note says so.
 - The profit shown is worked out from the price actually copied.
 - The Update button, and settings carried over to each new version.
 
